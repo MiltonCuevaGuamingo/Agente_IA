@@ -1,0 +1,19 @@
+--- Aplicaci-n-ERP-/src/main/java/com/example/nomina/persistencia/NominaDAO.java
++++ Aplicaci-n-ERP-/src/main/java/com/example/nomina/persistencia/NominaDAO.java
+@@ -76,7 +76,7 @@
+
+     public List<NominaCabecera> listarCabeceras() {
+         List<NominaCabecera> lista = new ArrayList<>();
+-        String sql = "SELECT NC.NUMERO, NC.FECHA, NC.NUM_COMPROBANTE, NC.TIPO_MACG "
++        String sql = "SELECT NC.NUMERO, NC.FECHA, NC.NUM_COMPROBANTE, NC.TIPO_MACG, "
+                    + "E.CEDULA, E.NOMBRE, E.FECHA_INGRESO, E.SUELDO "
+                    + "FROM NOMINA_CABECERA NC "
+                    + "JOIN EMPLEADO E ON NC.CEDULA_EMPLEADO = E.CEDULA "
+@@ -106,7 +106,7 @@
+
+     public NominaCabecera buscarCabecera(int numero) {
+-        String sql = "SELECT NC.NUMERO, NC.FECHA, NC.NUM_COMPROBANTE, NC.TIPO_MACG "
++        String sql = "SELECT NC.NUMERO, NC.FECHA, NC.NUM_COMPROBANTE, NC.TIPO_MACG, "
+                    + "E.CEDULA, E.NOMBRE, E.FECHA_INGRESO, E.SUELDO "
+                    + "FROM NOMINA_CABECERA NC "
+                    + "JOIN EMPLEADO E ON NC.CEDULA_EMPLEADO = E.CEDULA "
